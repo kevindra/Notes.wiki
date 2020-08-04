@@ -1,3 +1,3 @@
 ```javascript
-alert("welcome to the notes wiki")
+alert("Hello! welcome to my notes wiki")
 ```
