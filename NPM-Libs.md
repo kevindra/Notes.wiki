@@ -1,4 +1,4 @@
-# HTTP Requests using [request](https://www.npmjs.com/package/request)
+# [request](https://www.npmjs.com/package/request)
 
 **Installing:**
 ```bash
@@ -81,4 +81,11 @@ const get = async (..) => {
 ...
 
 get(..).then(console.log)
+```
+
+# [path](https://www.npmjs.com/package/path)
+
+## Resolve relative path to absolute
+```javascript
+path.resolve(__dirname, '../../hello.txt')
 ```
